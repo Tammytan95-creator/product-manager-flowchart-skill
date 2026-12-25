@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "verified_date_utc": "2026-12-25",
+  "upstream_repository": "https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill",
+  "upstream_commit": "ed84b7d9c08b071b29856f4175a0a9734e92702c",
+  "upstream_skill_author": "jojo",
+  "upstream_skill_version": "1.9",
+  "license": "Apache-2.0",
+  "license_scope": "已核验的上游原始技能及验证脚本。此清单不为整个本地创作仓库授予统一许可证。",
+  "copied_files": [
+    {
+      "local_path": "skills/business-swimlane-diagram/scripts/compare-connections.py",
+      "upstream_path": "skills/flowchart-drawing/scripts/compare-connections.py",
+      "upstream_git_blob_sha1": "1d6dd04287ff4cc35d6d5ddbc4c0403f7b6a5dd6",
+      "changes": "内容未修改，仅改变打包位置"
+    },
+    {
+      "local_path": "skills/business-swimlane-diagram/third_party/manufacturing-flowchart-skill/LICENSE",
+      "upstream_path": "LICENSE",
+      "upstream_git_blob_sha1": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+      "changes": "原文保留"
+    },
+    {
+      "local_path": "skills/business-swimlane-diagram/third_party/manufacturing-flowchart-skill/THIRD_PARTY_NOTICES.md",
+      "upstream_path": "THIRD_PARTY_NOTICES.md",
+      "upstream_git_blob_sha1": "f3354e04b8e6716a1dd6283e7cbbf34b1caed057",
+      "changes": "原文保留"
+    }
+  ],
+  "adapted_document": "skills/business-swimlane-diagram/references/reusable-drawing-methods.md",
+  "adapted_sources": [
+    {
+      "path": "skills/flowchart-drawing/SKILL.md",
+      "git_blob_sha1": "7b1188328a9ed439ed4c1010d556b29bccd9305c",
+      "url": "https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/skills/flowchart-drawing/SKILL.md"
+    },
+    {
+      "path": "skills/flowchart-drawing/references/plan.md",
+      "git_blob_sha1": "89becac9dffdd28788afa9dc473b9dede2e3d2a3",
+      "url": "https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/skills/flowchart-drawing/references/plan.md"
+    },
+    {
+      "path": "skills/flowchart-drawing/references/check.md",
+      "git_blob_sha1": "43534d3a59d826feaf65851fe145ce9ea718d8b4",
+      "url": "https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/skills/flowchart-drawing/references/check.md"
+    },
+    {
+      "path": "skills/flowchart-drawing/references/receipt-and-retry.md",
+      "git_blob_sha1": "f515d07fb560b4d1ea110579f4b7d8ee9dfe01a1",
+      "url": "https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/skills/flowchart-drawing/references/receipt-and-retry.md"
+    }
+  ],
+  "adapted_changes": [
+    "压缩并改写为业务泳道适用的方法说明",
+    "移除制造专用外廓、图标与配色要求",
+    "接入主图与必要子流程的衔接规范",
+    "补充脚本运行方式、退出状态与验证边界"
+  ],
+  "local_skill_provenance": {
+    "name": "business-swimlane-diagram",
+    "origin": "本机初始化及连续修订记录确认，由需求共同整理创建；未查到独立的第三方 GitHub 上游",
+    "independent_license": "未发现独立许可证，本地创作部分尚未单独声明许可"
+  },
+  "excluded_components": [
+    "布局审计脚本",
+    "离线编辑器与配套服务",
+    "图标库与构件库",
+    "制造示例与其他软件依赖"
+  ]
+}

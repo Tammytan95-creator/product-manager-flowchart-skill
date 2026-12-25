@@ -87,6 +87,11 @@
 skills/business-swimlane-diagram/
 ├── SKILL.md
 ├── agents/openai.yaml
+├── scripts/compare-connections.py
+├── third_party/manufacturing-flowchart-skill/
+│   ├── LICENSE
+│   ├── THIRD_PARTY_NOTICES.md
+│   └── provenance.json
 └── references/
     ├── voice-to-diagram.md
     ├── main-and-subprocess.md
@@ -94,6 +99,7 @@ skills/business-swimlane-diagram/
     ├── business-patterns.md
     ├── review-checklist.md
     ├── tool-integration.md
+    ├── reusable-drawing-methods.md
     └── user-evidence.md
 ```
 
@@ -114,10 +120,52 @@ skills/business-swimlane-diagram/
 重点核对业务对象与版本、恢复位置、重复办理、部分成功和整体结束条件。
 ```
 
+## 来源、许可证与借鉴范围
+
+核实结果：此前使用的两套本机技能，并非都从 GitHub 下载。制造业务流程图技能有可确认的第三方上游；业务泳道图技能是在本机根据需求共同整理创建，再发布到本仓库。
+
+| 技能 | 核实的原始来源 | 许可证与本仓库处理 |
+|---|---|---|
+| 制造业务流程图技能（`flowchart-drawing`） | [JoJo-LeanDigitalization/manufacturing-flowchart-skill](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill)，作者标注为 jojo；本次固定核验[上游提交](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/tree/ed84b7d9c08b071b29856f4175a0a9734e92702c)。本机五个未改动文件的 Git 对象校验值与该提交一致。 | 上游[许可证原文](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/LICENSE)和[第三方声明](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/THIRD_PARTY_NOTICES.md)明确将原始技能及验证脚本列为 Apache License 2.0。按此复用下列方法与一个脚本，并保留许可证和声明。 |
+| 业务泳道图技能（`business-swimlane-diagram`） | 本机初始化及连续修订记录可确认是共同整理创建；未查到独立的 GitHub 上游。本仓库是目前查到的首次公开发布位置。 | 未发现其独立许可证。本仓库尚未为本地创作部分单独声明许可证；第三方文件与改编内容的许可范围见[第三方使用声明](THIRD_PARTY_NOTICES.md)。公开仓库本身不等于对全部内容授予开源许可。 |
+
+本机制造业务流程图技能的版本字段曾被改为 `1.11`，本次核验的上游技能版本为 `1.9`。本机内容包含后续定制，不能把整个本机文件夹称为未修改的上游版本。详细证据和文件校验值见[来源与许可证核验记录](docs/source-and-license-review.md)。
+
+### 借鉴并整合了哪些内容
+
+- 跟踪同一业务对象，明确执行者、输入产出、完成依据和缺项去向；先走正常路径，再改变一个必要条件复核。
+- 判断连线接菱形尖端，交接接到实际接手动作，等待解除后回到真正需要核对的位置。
+- 区分提交、受理、收到回执和业务生效；结合材料处理重复到达及部分完成。
+- 分开检查业务含义、图面预览和可编辑性；保留旧稿，修订后重走受影响路径。
+- 原样纳入[连线保存前后比较脚本](skills/business-swimlane-diagram/scripts/compare-connections.py)，比较端点、指定接点、折点及线标的变化。脚本来自上述固定提交，不依赖原配套编辑器。
+
+上述方法已整理进技能的[复用绘制与验证方法](skills/business-swimlane-diagram/references/reusable-drawing-methods.md)，不只是列出来源链接。
+
+### 本项目新增或针对业务细化的规则
+
+| 本项目规则 | 相对借鉴内容的新增或调整 |
+|---|---|
+| 自动语音识别转写到业务图 | 保留口述中的否定、修正和范围；区分业务动作、页面操作与数据流；只澄清会改变业务去向的缺口。 |
+| 主图与子流程拆分 | 将上游默认集中在同一画布的方式，调整为按复杂度拆图；主图保留关键动作、判断和整体放行，子图写清进入条件、回退路径、恢复条件和具体返回位置。 |
+| 黑白单线与单层框 | 业务泳道采用表格式黑白画法；操作及子流程入口统一普通单层矩形，替代制造图解的动作图标、阶段色块及特殊外廓。 |
+| 跨图判断归属 | 核对同一对象、版本和条件；避免子图返回后无依据地重复办理，保留信息变化后的必要复核与整体完成判断。 |
+| 饮食服务中的审核修订 | 仅改话术时保留人工文案；事实变化时重新分析生成；资料不足先澄清；修订后呈现当前版本及依据，再重新人工审核。 |
+| 饮食服务中的发送恢复 | 在上游单项与整体完成、回执及重试原则上细化：文字与视频分别记录结果，只处理未办结项；结果不明先核实；单项处理后返回主图汇总判断。 |
+
+这些是本项目整理、改编和新增的具体规则，不把通用流程图知识或上游已有原则声称为独创。饮食案例用于演示流程衔接，不代表已验证真实业务系统。
+
 ## 工具配合与公开内容
 
-本技能提供业务梳理、绘制和复核规范，可配合支持语义图元的编辑器使用。已有合法安装的第三方流程图技能时，可以按其许可和实际能力配合使用；本仓库没有重新分发来源许可尚未确认的第三方程序、构件或技能包。
+本技能可配合支持语义图元的编辑器使用。已安装第三方技能时，可以按实际能力配合使用。本仓库只纳入已核验许可的一个验证脚本和改编方法，没有打包上游离线编辑器、图标库、构件库、制造示例或其他依赖。原始第三方声明中涉及这些组件的条款予以保留，但不表示本仓库分发了这些组件。
 
 仓库保留抽象规则和演示案例，不包含原始聊天记录、个人会话编号、本机路径或真实客户资料。
 
 在仓库根目录运行 `python3 scripts/validate_package.py`，可检查技能基本结构、相对链接、案例图册页面与单层框约束。业务正确性仍需按具体情形走读。
+
+比较同一底稿和编辑器保存后的图册时运行：
+
+```bash
+python3 skills/business-swimlane-diagram/scripts/compare-connections.py 底稿.drawio 保存后.drawio
+```
+
+使用 Python 3.8 或更新版本。退出状态为零表示没有发现脚本判定为需要核实的接线变化，为一表示存在需要核实的变化，为二表示无法读取或比较。所有报告内容仍需结合预期修改人工核对，不能据此宣告业务正确或图面无重叠。

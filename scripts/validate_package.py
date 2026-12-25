@@ -4,6 +4,8 @@ from pathlib import Path
 from urllib.parse import unquote
 from xml.etree import ElementTree as E
 import re
+import hashlib
+import json
 
 root=Path(__file__).resolve().parents[1]
 skill=root/'skills/business-swimlane-diagram/SKILL.md'
@@ -30,4 +32,9 @@ for c in atlas.iter('mxCell'):
 for obj in atlas.iter('object'):
  link=obj.get('link','')
  if link.startswith('data:page/'):assert link.removeprefix('data:page/') in pages, '页间链接不存在'
-print('技能结构、相对引用、图册页面和单层框检查通过。')
+manifest=json.loads((root/'skills/business-swimlane-diagram/third_party/manufacturing-flowchart-skill/provenance.json').read_text(encoding='utf-8'))
+for item in manifest['copied_files']:
+ data=(root/item['local_path']).read_bytes()
+ actual=hashlib.sha1(b'blob '+str(len(data)).encode()+b'\0'+data).hexdigest()
+ assert actual==item['upstream_git_blob_sha1'], f"第三方文件与记录的原始版本不符：{item['local_path']}"
+print('技能结构、相对引用、图册页面、单层框和第三方原文件校验通过。')
