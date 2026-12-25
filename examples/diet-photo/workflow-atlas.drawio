@@ -1,0 +1,617 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="26.0.0">
+  <diagram id="main" name="饮食图片服务｜主业务流程">
+    <mxGraphModel dx="1760" dy="2040" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="2040" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="饮食图片服务｜主业务流程" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=31;fontStyle=1;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="28" width="1680" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="逻辑校正版：沿同一条用餐记录，检查补充、修订与发送恢复后的衔接。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=19;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="86" width="1680" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" value="客户" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="420" height="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="健康管理人员" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="420" height="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" value="企业微信侧边栏" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="180" width="420" height="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="主动健康管理平台" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="180" width="420" height="1740" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="开始" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="customer">
+          <mxGeometry x="150.0" y="86.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="photo" value="发送饮食图片" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="customer">
+          <mxGeometry x="70.0" y="174.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="launch" value="发起本餐饮食分析" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="174.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="bind" value="关联客户与用餐记录" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="174.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="identify" value="识别饮食图片" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="174.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="info" value="检查用餐信息" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="294.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="enough" value="信息是否足够？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="410.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <object id="clarify" label="执行信息澄清子流程" link="data:page/clarify">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+            <mxGeometry x="70.0" y="434.0" width="280" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="analysis" value="分析饮食并生成回复" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="574.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="quality" value="回复质量校验&#10;是否通过？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="690.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <object id="revise" label="执行审核退回子流程" link="data:page/revise">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+            <mxGeometry x="70.0" y="714.0" width="280" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="show" value="呈现当前版本&#10;分析依据与回复" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="884.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="审核当前版本&#10;分析结论与回复" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="884.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="approved" value="是否批准当前版本？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="1000.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" value="核对客户与待发送内容" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="1164.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="send" value="按原审核版本发送内容" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="1164.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="sent" value="本次内容是否&#10;全部发送成功？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="1280.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="receive" value="接收已发送回复&#10;及所选视频" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="customer">
+          <mxGeometry x="70.0" y="1304.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <object id="recover" label="执行发送异常子流程" link="data:page/sending">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+            <mxGeometry x="70.0" y="1444.0" width="280" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="save" value="保存本餐服务记录" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="1544.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="结束" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="150.0" y="1646.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="start" target="photo" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" edge="1" parent="1" source="photo" target="launch" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" edge="1" parent="1" source="launch" target="bind" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="bind" target="identify" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="identify" target="info" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="info" target="enough" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="否" edge="1" parent="1" source="enough" target="clarify" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="35.0" y="-20.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="clarify" target="info" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=0;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="是" edge="1" parent="1" source="enough" target="analysis" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30.0" y="-2.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="analysis" target="quality" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="否" edge="1" parent="1" source="quality" target="revise" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="35.0" y="-20.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="是" edge="1" parent="1" source="quality" target="show" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1510" y="1100" />
+            </Array>
+            <mxPoint x="115.0" y="-90.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="修订校验通过" edge="1" parent="1" source="revise" target="show" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90.0" y="-5.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="需客户补充" edge="1" parent="1" source="revise" target="clarify" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=0;entryX=0.5;entryY=1;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="" edge="1" parent="1" source="show" target="review" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="review" target="approved" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="否" edge="1" parent="1" source="approved" target="revise" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="1240" />
+              <mxPoint x="490" y="930" />
+            </Array>
+            <mxPoint x="-35.0" y="290.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="是" edge="1" parent="1" source="approved" target="confirm" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30.0" y="-2.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" value="" edge="1" parent="1" source="confirm" target="send" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" edge="1" parent="1" source="send" target="sent" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e21" value="是" edge="1" parent="1" source="sent" target="receive" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="245.0" y="-20.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e22" value="否或结果不明" edge="1" parent="1" source="sent" target="recover" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80.0" y="-2.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e23" value="" edge="1" parent="1" source="recover" target="sent" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1270" y="1660" />
+              <mxPoint x="1270" y="1520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e24" value="" edge="1" parent="1" source="receive" target="save" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="1760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" value="" edge="1" parent="1" source="save" target="end" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note0" value="澄清只补充原记录，返回主图统一检查；退回修订缺资料时先澄清，修订校验通过后展示新版本再审核。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1935" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" value="回复与视频逐条记录发送结果，已成功项不重发；本次全部发送成功后才办结。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1964" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" value="可选视频须经人工审核；发送与批准绑定原客户、用餐记录和内容版本，不等待客户阅读或回复。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1993" width="1680" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="clarify" name="信息澄清子流程">
+    <mxGraphModel dx="1760" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1120" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="信息澄清子流程" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=31;fontStyle=1;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="28" width="1680" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="入口：主图“信息是否足够？”为否。&#10;恢复：收到补充并更新原记录后，返回主图“检查用餐信息”，由主图判断是否足够。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=19;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="86" width="1680" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" value="客户" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="420" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="健康管理人员" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="420" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" value="企业微信侧边栏" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="180" width="420" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="主动健康管理平台" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="180" width="420" height="820" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="开始" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="150.0" y="86.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="question" value="生成缺项澄清问题" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="184.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="show" value="呈现澄清问题" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="184.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="审核澄清问题" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="184.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="send" value="发送已审核问题" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="324.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="answer" value="回答问题或补充图片" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="customer">
+          <mxGeometry x="70.0" y="324.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" value="提交本次补充内容" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="464.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="merge" value="更新原记录&#10;及新图片识别结果" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="464.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <object id="return" label="返回主图&#10;检查用餐信息" link="data:page/main">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+            <mxGeometry x="70.0" y="604.0" width="280" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="end" value="结束" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="150.0" y="726.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="start" target="question" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" edge="1" parent="1" source="question" target="show" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" edge="1" parent="1" source="show" target="review" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="" edge="1" parent="1" source="review" target="send" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="480" />
+              <mxPoint x="1090" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="" edge="1" parent="1" source="send" target="answer" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="answer" target="submit" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="" edge="1" parent="1" source="submit" target="merge" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="merge" target="return" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="return" target="end" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note0" value="本子流程只办理一轮补充，不重复判断信息是否足够；若仍不足，主图再次调用澄清。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1015" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" value="新图片需要更新识别结果；只有文字补充时沿用有效识别结果，不重复识别旧图片。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1044" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" value="客户未回答时停留等待，不推断餐次、不另建用餐记录；收到补充不等于信息已经足够。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1073" width="1680" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="revise" name="审核退回子流程">
+    <mxGraphModel dx="1760" dy="1520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1520" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="审核退回子流程" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=31;fontStyle=1;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="28" width="1680" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="入口：回复质量校验未通过，或健康管理人员未批准当前版本。&#10;恢复：资料不足返回“执行信息澄清子流程”；修订校验通过返回“呈现当前版本分析依据与回复”。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=19;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="86" width="1680" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" value="客户" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="420" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="健康管理人员" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="420" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" value="企业微信侧边栏" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="180" width="420" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="主动健康管理平台" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="180" width="420" height="1220" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="开始" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="150.0" y="86.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="reasons" value="汇总退回原因" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="184.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="correct" value="修订当前版本回复" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="184.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="data" value="修订资料是否齐全？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="320.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <object id="need_info" label="返回主图&#10;执行信息澄清子流程" link="data:page/main">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+            <mxGeometry x="70.0" y="344.0" width="280" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="facts" value="是否涉及事实&#10;或分析变更？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="480.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="submit_analysis" value="提交分析修订" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="504.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="analysis" value="更新本餐分析" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="504.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="generate" value="重新生成客户回复" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="624.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="keep" value="保留人工修订文案" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="684.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="submit" value="提交修订后的回复" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="684.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="validate" value="校验当前修订版本" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="764.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="passed" value="质量校验是否通过？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="70.0" y="860.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="show" value="呈现未通过的问题" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="884.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <object id="return" label="返回主图&#10;呈现当前版本分析依据与回复" link="data:page/main">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+            <mxGeometry x="50.0" y="1024.0" width="320" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="end" value="结束" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="150.0" y="1156.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="start" target="reasons" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" edge="1" parent="1" source="reasons" target="correct" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="" edge="1" parent="1" source="correct" target="data" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="否" edge="1" parent="1" source="data" target="need_info" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.0" y="-20.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="是" edge="1" parent="1" source="data" target="facts" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="" edge="1" parent="1" source="need_info" target="end" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1700" y="560" />
+              <mxPoint x="1700" y="1360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="是" edge="1" parent="1" source="facts" target="submit_analysis" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.0" y="-20.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="submit_analysis" target="analysis" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="analysis" target="generate" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="generate" target="validate" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="否" edge="1" parent="1" source="facts" target="keep" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30.0" y="-12.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="" edge="1" parent="1" source="keep" target="submit" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="" edge="1" parent="1" source="submit" target="validate" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="980" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="" edge="1" parent="1" source="validate" target="passed" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="否" edge="1" parent="1" source="passed" target="show" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="35.0" y="-20.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="" edge="1" parent="1" source="show" target="correct" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="1100" />
+              <mxPoint x="490" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="是" edge="1" parent="1" source="passed" target="return" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30.0" y="-2.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" value="" edge="1" parent="1" source="return" target="end" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note0" value="仅改表达时保留人工修订文案；事实或分析改变时更新分析并重新生成。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1415" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" value="资料不足不得编造内容，先回主图澄清；任何修订均使原批准失效，展示新版本后重新人工审核。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1444" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" value="本子流程不发送回复；两个返回动作分别对应主图的两条恢复路径，不代表整餐服务结束。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1473" width="1680" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="sending" name="发送异常子流程">
+    <mxGraphModel dx="1760" dy="1360" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1360" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="发送异常子流程" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=31;fontStyle=1;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="28" width="1680" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="subtitle" value="入口：主图中仍有失败或结果不明的发送项；每次处理一条未办结内容。&#10;恢复：记录该条处理结果后，返回主图“本次内容是否全部发送成功？”判断整体结果。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=19;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="86" width="1680" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="customer" value="客户" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="420" height="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="manager" value="健康管理人员" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="180" width="420" height="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="sidebar" value="企业微信侧边栏" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="880" y="180" width="420" height="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="platform" value="主动健康管理平台" style="swimlane;horizontal=1;startSize=70;collapsible=0;rounded=0;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#555555;strokeWidth=1.3;fontColor=#111111;fontFamily=PingFang SC;fontSize=25;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="180" width="420" height="1060" as="geometry" />
+        </mxCell>
+        <mxCell id="start" value="开始" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="150.0" y="86.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="verify" value="核对一条未办结发送项" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="184.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="该条发送状态是什么？" style="rhombus;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="300.0" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="confirmed" value="登记该条发送成功" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="324.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="confirm" value="人工确认该条补发内容" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="504.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="send" value="仅补发该条原审核内容" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="504.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="read" value="记录该条补发结果" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="sidebar">
+          <mxGeometry x="70.0" y="644.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="wait" value="等待该条核实依据" style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="manager">
+          <mxGeometry x="70.0" y="704.0" width="280" height="72" as="geometry" />
+        </mxCell>
+        <object id="return" label="返回主图&#10;本次内容是否全部发送成功？" link="data:page/main">
+          <mxCell style="rounded=0;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+            <mxGeometry x="50.0" y="864.0" width="320" height="72" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="end" value="结束" style="ellipse;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;spacing=8;fillColor=#ffffff;strokeColor=#111111;strokeWidth=1.8;fontColor=#111111;fontFamily=PingFang SC;fontSize=20;" vertex="1" parent="platform">
+          <mxGeometry x="150.0" y="996.0" width="120" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" edge="1" parent="1" source="start" target="verify" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="" edge="1" parent="1" source="verify" target="result" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="已确认成功" edge="1" parent="1" source="result" target="confirmed" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="20.0" y="-30.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="明确失败或未发送" edge="1" parent="1" source="result" target="confirm" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="85.0" y="-12.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="结果不明" edge="1" parent="1" source="result" target="wait" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="540" />
+              <mxPoint x="490" y="920" />
+            </Array>
+            <mxPoint x="-22.0" y="-210.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="取得新依据" edge="1" parent="1" source="wait" target="verify" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=0;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="884" />
+              <mxPoint x="850" y="400" />
+            </Array>
+            <mxPoint x="50.0" y="-272.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="" edge="1" parent="1" source="confirm" target="send" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="" edge="1" parent="1" source="send" target="read" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="" edge="1" parent="1" source="read" target="return" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1090" y="1080" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="" edge="1" parent="1" source="confirmed" target="return" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=1;exitY=0.5;entryX=1;entryY=0.5;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1700" y="540" />
+              <mxPoint x="1700" y="1080" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="" edge="1" parent="1" source="return" target="end" style="edgeStyle=segmentEdgeStyle;rounded=0;endArrow=block;endFill=1;strokeColor=#111111;strokeWidth=1.8;exitX=0.5;exitY=1;entryX=0.5;entryY=0;exitPerimeter=0;entryPerimeter=0;jumpStyle=arc;jumpSize=8;fontFamily=PingFang SC;fontSize=18;fontColor=#111111;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note0" value="回复和视频分别记录结果；已确认成功的项不重发，结果不明时等待新依据。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1255" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note1" value="仅对明确失败或未发送项人工确认补发，保持原客户、用餐记录与内容版本不变。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1284" width="1680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="note2" value="本子流程不修改审核内容；返回只带回单条结果，不宣告整组成功，也不要求客户已阅读。" style="text;html=0;whiteSpace=wrap;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;fontColor=#111111;fontFamily=PingFang SC;fontSize=17;fontStyle=0;flowchartTitle=note;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1313" width="1680" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

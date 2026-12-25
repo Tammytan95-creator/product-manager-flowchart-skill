@@ -1,0 +1,7 @@
+interface:
+  display_name: "产品经理业务流程图绘制与复核"
+  short_description: "从口述或语音转写需求到单层框泳道图，核对主子流程、版本审核和异常恢复"
+  default_prompt: "使用 $business-swimlane-diagram，将这段需求整理为主业务流程与必要子流程，并复核返回位置和重复步骤。"
+
+policy:
+  allow_implicit_invocation: true
