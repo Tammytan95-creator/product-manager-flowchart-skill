@@ -6,7 +6,7 @@
   "upstream_skill_author": "jojo",
   "upstream_skill_version": "1.9",
   "license": "Apache-2.0",
-  "license_scope": "已核验的上游原始技能及验证脚本。此清单不为整个本地创作仓库授予统一许可证。",
+  "license_scope": "已核验的上游原始技能及验证脚本采用 Apache License 2.0；本项目新增和整理的内容现亦采用 Apache License 2.0，见仓库及技能目录中的 LICENSE 与 NOTICE。第三方原有归属与条款继续保留。",
   "copied_files": [
     {
       "local_path": "skills/business-swimlane-diagram/scripts/compare-connections.py",
@@ -59,7 +59,8 @@
   "local_skill_provenance": {
     "name": "business-swimlane-diagram",
     "origin": "本机初始化及连续修订记录确认，由需求共同整理创建；未查到独立的第三方 GitHub 上游",
-    "independent_license": "未发现独立许可证，本地创作部分尚未单独声明许可"
+    "independent_license": "此前未发现历史独立许可证；现按维护者明确选择，本项目新增和整理的内容采用 Apache License 2.0。",
+    "license": "Apache-2.0"
   },
   "excluded_components": [
     "布局审计脚本",

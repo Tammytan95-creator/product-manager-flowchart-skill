@@ -4,6 +4,14 @@
 
 本仓库提供可安装的技能、绘制规则和一个经过业务逻辑修正的完整案例。适用于服务签约、日常服务、客户沟通、智能回复等跨角色业务。
 
+## 许可证
+
+本项目自行新增和整理的技能规则、说明文档、验证代码，以及演示案例的可编辑源图与导出预览，均采用 **Apache License 2.0**。许可证全文见根目录 [LICENSE](LICENSE)，版权与归属说明见 [NOTICE](NOTICE)。
+
+复用的第三方脚本和改编方法继续保留上游 Apache License 2.0、作者归属及修改说明，详见[第三方使用声明](THIRD_PARTY_NOTICES.md)。该许可声明不改变第三方内容原有的权利归属或条款。
+
+单独安装技能文件夹时，随附的 [LICENSE](skills/business-swimlane-diagram/LICENSE)、[NOTICE](skills/business-swimlane-diagram/NOTICE) 与第三方声明应一并保留。
+
 ## 从转写文本到图的完整过程
 
 接收转写文本 → 梳理业务含义 → 澄清关键缺口 → 明确主线和边界 → 拆分必要子流程 → 绘制泳道图 → 核对跨图逻辑 → 导出与交付。
@@ -86,6 +94,8 @@
 ```text
 skills/business-swimlane-diagram/
 ├── SKILL.md
+├── LICENSE
+├── NOTICE
 ├── agents/openai.yaml
 ├── scripts/compare-connections.py
 ├── third_party/manufacturing-flowchart-skill/
@@ -127,7 +137,7 @@ skills/business-swimlane-diagram/
 | 技能 | 核实的原始来源 | 许可证与本仓库处理 |
 |---|---|---|
 | 制造业务流程图技能（`flowchart-drawing`） | [JoJo-LeanDigitalization/manufacturing-flowchart-skill](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill)，作者标注为 jojo；本次固定核验[上游提交](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/tree/ed84b7d9c08b071b29856f4175a0a9734e92702c)。本机五个未改动文件的 Git 对象校验值与该提交一致。 | 上游[许可证原文](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/LICENSE)和[第三方声明](https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill/blob/ed84b7d9c08b071b29856f4175a0a9734e92702c/THIRD_PARTY_NOTICES.md)明确将原始技能及验证脚本列为 Apache License 2.0。按此复用下列方法与一个脚本，并保留许可证和声明。 |
-| 业务泳道图技能（`business-swimlane-diagram`） | 本机初始化及连续修订记录可确认是共同整理创建；未查到独立的 GitHub 上游。本仓库是目前查到的首次公开发布位置。 | 未发现其独立许可证。本仓库尚未为本地创作部分单独声明许可证；第三方文件与改编内容的许可范围见[第三方使用声明](THIRD_PARTY_NOTICES.md)。公开仓库本身不等于对全部内容授予开源许可。 |
+| 业务泳道图技能（`business-swimlane-diagram`） | 本机初始化及连续修订记录可确认是共同整理创建；未查到独立的 GitHub 上游。本仓库是目前查到的首次公开发布位置。 | 本项目新增和整理的内容现明确采用 [Apache License 2.0](LICENSE)。此前未发现历史独立许可证，不影响维护者本次对自有新增内容作出的许可选择；第三方内容保留原有归属与声明。 |
 
 本机制造业务流程图技能的版本字段曾被改为 `1.11`，本次核验的上游技能版本为 `1.9`。本机内容包含后续定制，不能把整个本机文件夹称为未修改的上游版本。详细证据和文件校验值见[来源与许可证核验记录](docs/source-and-license-review.md)。
 

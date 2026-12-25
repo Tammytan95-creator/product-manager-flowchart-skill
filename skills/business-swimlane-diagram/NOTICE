@@ -1,0 +1,15 @@
+业务泳道图绘制与复核技能
+Copyright 2026 Tammytan95-creator and contributors.
+
+本项目新增和整理的技能规则、说明文档与代码采用 Apache License 2.0，
+全文见本目录 LICENSE。
+
+本技能借鉴并改编 jojo / JoJo-LeanDigitalization 的制造业务流程图技能，
+并原样复用其中的 scripts/compare-connections.py 验证脚本。
+原始来源：https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill
+固定提交：ed84b7d9c08b071b29856f4175a0a9734e92702c
+
+改编文件 references/reusable-drawing-methods.md 已标明修改范围。
+上游许可证、第三方声明与来源清单保留在
+third_party/manufacturing-flowchart-skill/ 目录。
+第三方作品保留其原有版权归属；本声明不修改许可证条款。

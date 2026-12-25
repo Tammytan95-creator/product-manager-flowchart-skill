@@ -1,0 +1,14 @@
+产品经理从口述需求到业务流程图的绘制与复核规范
+Copyright 2026 Tammytan95-creator and contributors.
+
+本项目自行新增和整理的技能规则、说明文档、验证代码，以及演示案例的
+可编辑源图与导出预览，均采用 Apache License 2.0，全文见 LICENSE。
+
+本项目借鉴并改编 jojo / JoJo-LeanDigitalization 的制造业务流程图技能，
+并原样复用其中的 compare-connections.py 验证脚本。
+原始来源：https://github.com/JoJo-LeanDigitalization/manufacturing-flowchart-skill
+固定提交：ed84b7d9c08b071b29856f4175a0a9734e92702c
+
+第三方归属、改编范围和原始声明见 THIRD_PARTY_NOTICES.md，以及
+skills/business-swimlane-diagram/third_party/manufacturing-flowchart-skill/。
+第三方作品保留其原有版权归属；本声明不修改许可证条款。
