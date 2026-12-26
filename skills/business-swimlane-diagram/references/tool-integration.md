@@ -9,3 +9,7 @@
 本技能已纳入[改编后的绘制与验证方法](reusable-drawing-methods.md)和[原样保留的连线比较脚本](../scripts/compare-connections.py)，随附[许可证](../third_party/manufacturing-flowchart-skill/LICENSE)、[上游第三方声明](../third_party/manufacturing-flowchart-skill/THIRD_PARTY_NOTICES.md)与[来源清单](../third_party/manufacturing-flowchart-skill/provenance.json)。这些文件随技能安装，不依赖仓库外部目录。脚本使用 Python 标准库，可独立比较保存前后的图册；没有纳入依赖配套软件的布局审计脚本、离线编辑器、图标库或构件库。
 
 工具缺失时选择可用替代方案，并如实说明没有执行的检查。不得把静态结构检查当作真实渲染、把图面检查当作业务逻辑正确，也不得声称已经验证真实业务系统。
+
+## 统一入口与跨会话规则
+
+业务流程图、主流程图和子流程图也属于本技能的使用范围。原流程图入口存在时保留其工具能力，并关联本技能的[流程层次与节点措辞](process-levels-and-wording.md)。跨会话规则需要写入当前工具的用户级指令，方法见仓库的全局流程图规则文档；仅上传仓库不会自动改变其他设备。

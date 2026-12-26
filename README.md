@@ -4,6 +4,14 @@
 
 本仓库提供可安装的技能、绘制规则和一个经过业务逻辑修正的完整案例。适用于服务签约、日常服务、客户沟通、智能回复等跨角色业务。
 
+## 统一流程图规则
+
+业务流程图、主流程图、子流程图和泳道图统一遵循完整文案、不用冒号、正常主线优先及主子流程分层的要求。不凭空增加停止分支，不把保存状态或返回主图画成用户动作。必要质量检查保留，人工审核按具体业务要求决定。
+
+已将规则接入[技能入口](skills/business-swimlane-diagram/SKILL.md)、[层次与节点措辞](skills/business-swimlane-diagram/references/process-levels-and-wording.md)和[交付检查](skills/business-swimlane-diagram/references/review-checklist.md)。跨会话使用与原流程图入口的关联方法见[全局流程图规则](docs/全局流程图规则.md)。
+
+本次更新检查技能包结构、相对引用和原案例的结构约束；未重新绘制历史示例，也未重新进行新会话自动调用测试。以下既有案例和测试说明保留原有验证范围，不代表已按本次规则逐图复核。
+
 ## 许可证
 
 本项目自行新增和整理的技能规则、说明文档、验证代码，以及演示案例的可编辑源图与导出预览，均采用 **Apache License 2.0**。许可证全文见根目录 [LICENSE](LICENSE)，版权与归属说明见 [NOTICE](NOTICE)。
@@ -103,6 +111,7 @@ skills/business-swimlane-diagram/
 │   ├── THIRD_PARTY_NOTICES.md
 │   └── provenance.json
 └── references/
+    ├── process-levels-and-wording.md
     ├── voice-to-diagram.md
     ├── main-and-subprocess.md
     ├── cross-diagram-review.md
